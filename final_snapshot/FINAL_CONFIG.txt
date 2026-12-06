@@ -1,0 +1,42 @@
+Final Pathology RAG Configuration
+
+Question-dependent fusion:
+Yes/No alpha = 0.3
+Open-ended alpha = 0.8
+
+Top K = 1
+QA evidence per image = 2
+Candidate pool = 30
+
+Confidence gate:
+Adaptive multi-signal confidence
+Frozen threshold = 0.396
+Calibration source = validation split only
+
+Yes/No confidence:
+semantic percentile + combined percentile + margin percentile
+
+Open-ended confidence:
+visual percentile + combined percentile + margin percentile
+
+Final held-out test:
+Sample size = 100
+Seed = 0
+
+Ungated V4:
+Coverage = 1.00
+EM = 0.300
+F1 = 0.324
+Contains = 0.320
+YesNo Accuracy = 0.386
+OpenEnded EM = 0.232
+
+Gated V5:
+Coverage = 0.71
+EM = 0.394
+F1 = 0.420
+Contains = 0.423
+YesNo Accuracy = 0.486
+OpenEnded EM = 0.306
+
+Abstained = 29/100
